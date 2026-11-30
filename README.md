@@ -4,13 +4,13 @@ Student	Dhruv sharma
 Roll number	2501730373
 K	73 (last two digits of the roll number)
 Course	Nand to Tetris - I (ETCNTC301), School of Engineering & Technology, K.R. Mangalam University
-Personal parameters (K = 62)
+Personal parameters (K = 73)
 Item	Calculation	Result
 Start row	K	73 (rows 73 to 81)
 Height	given	20 rows
 Width	16 x ((73 mod 4) + 1) = 16 x 3	48 pixels = 3 words per row
-Start address	16384 + 32 x 62	18368
-Assembler feature	62 mod 3 = 2	Warning when a label is defined twice
+Start address	16384 + 32 x 73	18368
+Assembler feature	73 mod 3 = 2	Warning when a label is defined twice
 Folder contents
 File	Purpose
 CPU.hdl, Memory.hdl, Computer.hdl	Part A - the Hack computer (HDL)
@@ -31,7 +31,7 @@ Box program in the official CPU Emulator
 
 Open the Nand to Tetris Web IDE (or desktop CPU Emulator).
 Load Box.hack, set the speed to Fast, and enable the keyboard.
-Hold any key: the black box appears at row 62. Release it: the box disappears.
+Hold any key: the black box appears at row 73. Release it: the box disappears.
 
 HDL tests (official Hardware Simulator) Copy CPU.hdl, Memory.hdl and Computer.hdl into the Project 5 folder and run CPU.tst, Memory.tst and ComputerAdd.tst / ComputerMax.tst / ComputerRect.tst. The ALU, ARegister, DRegister, PC, RAM16K, Screen, Keyboard and ROM32K chips are used as built-in chips.
 

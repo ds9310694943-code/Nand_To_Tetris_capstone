@@ -2,13 +2,13 @@ Nand to Tetris - I Capstone: Make the Computer Draw a Box
 	
 Student	Dhruv sharma 
 Roll number	2501730373
-K	62 (last two digits of the roll number)
+K	73 (last two digits of the roll number)
 Course	Nand to Tetris - I (ETCNTC301), School of Engineering & Technology, K.R. Mangalam University
 Personal parameters (K = 62)
 Item	Calculation	Result
-Start row	K	62 (rows 62 to 81)
+Start row	K	73 (rows 73 to 81)
 Height	given	20 rows
-Width	16 x ((62 mod 4) + 1) = 16 x 3	48 pixels = 3 words per row
+Width	16 x ((73 mod 4) + 1) = 16 x 3	48 pixels = 3 words per row
 Start address	16384 + 32 x 62	18368
 Assembler feature	62 mod 3 = 2	Warning when a label is defined twice
 Folder contents
